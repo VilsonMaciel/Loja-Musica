@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Gravadoras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        
+        <h2>Cadastro de Gravadoras</h2>
+        
+        <div class="sla">
+            
+            <form id="form-create">
+                <label>
+                    Nome
+                    <input type="text" name="nome">
+                </label>
+                
+                <button>Salvar</button>
+            </form>
+        </div>
+        
+        <h2>Alterar Nome</h2>
+        
+        <div class="sla">
+            
+            <form id="form-update">
+                <label>
+                    ID
+                    <input type="text" name="id">
+                </label>
+                <label>
+                    Nome
+                    <input type="text" name="novoNome">
+                </label>
+                
+                <button>Salvar</button>
+            </form>
+
+        </div>
+
+        <h2>Excluir Gravadora (Por ID)</h2>
+        
+        <div class="sla">
+            
+            <form id="form-delete">
+                <label>
+                    ID
+                    <input type="text" name="id">
+                </label>
+                
+                <button>Excluir</button>
+            </form>
+            
+        </div>
+        
+    </main>
+
+        <a href="./index.html">Voltar</a>
+
+        <button id="listar" type="submit">Listar Gravadoras</button>
+        
+        <div id="div-gravadoras"></div>
+
+    <script src="rendererGravadora.js"></script>
+</body>
+</html>

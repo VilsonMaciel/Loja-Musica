@@ -1,0 +1,23 @@
+.sla {
+    display: flex;
+}
+
+form {
+    display: flex;  
+    flex-direction: column;
+}
+
+#div-estilos {
+    display: flex;
+    flex-direction: column;
+    gap:10;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}

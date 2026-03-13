@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Musicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+
+        <h2>Cadastro de Musicas</h2>
+        
+        <div class="sla">
+            
+            <form id="form-create">
+
+                <label>Nome<input type="text" name="nome"></label>
+                <label>Duração<input type="time" name="duracao"></label>
+                <label>Data de Lançamento<input type="date" name="dataLancamento"></label>
+                <label>Estilo<input type="text" name="estilo"></label>
+                
+                <a href="musica-disco.html"><button>Salvar</button></a>
+                
+            </form>
+            
+        </div>
+        
+        <h2>Modificar Musica</h2>
+        
+        <div class="sla">
+            
+            <form id="form-update">
+
+                <label>ID<input type="text" name="id"></label>
+                <label>Novo Nome<input type="text" name="novoNome"></label>
+                <label>Nova Duração<input type="time" name="novoDuracao"></label>
+                <label>Data de Lançamento<input type="date" name="novaDataLancamento"></label>
+                <label>Estilo<input type="text" name="novoEstilo"></label>
+                
+                <button>Salvar</button>
+
+            </form>
+
+        </div>
+
+        <h2>Excluir Musica (Por ID)</h2>
+        
+        <div class="sla">
+            
+            <form id="form-delete">
+
+                <label>ID<input type="text" name="id"></label>
+                
+                <button>Excluir</button>
+
+            </form>
+            
+        </div>
+
+    </main>
+
+    <a href="./index.html">Voltar</a>
+
+    <button id="listar" type="submit">Listar Musicas</button>
+    
+    <div id="div-musicas"></div>
+
+    <script src="rendererMusica.js"></script>
+</body>
+</html>

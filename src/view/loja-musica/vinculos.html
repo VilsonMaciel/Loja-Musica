@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Relação musica-disco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Vincular Informações Adicionais</h1>
+
+    <button id="listarDisco" type="submit">Listar Discos</button>
+
+    <div id="div-discos"></div>
+    
+    <button id="listarArtista" type="submit">Listar Artistas</button>
+    
+    <div id="div-artistas"></div>
+
+    <form action="" id="form-create">
+        <label>Selecione um disco (por ID):</label>
+        <input type="text" name="disco-id">
+
+        <label>Selecione um interprete (por ID):</label>
+        <input type="text" name="interprete-id">
+
+        <label>Selecione um compositor (por ID):</label>
+        <input type="text" name="compositor-id">
+
+        <button type="submit">Vincular</button>
+    </form>
+
+    <script src="rendererVinculos.js"></script>
+
+</body>
+</html>

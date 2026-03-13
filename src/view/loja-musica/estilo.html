@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Estilos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        
+        <h2>Cadastro de Estilos</h2>
+        
+        <div class="sla">
+            
+            <form id="form-create">
+                <label>
+                    Descrição
+                    <input type="text" name="descricao">
+                </label>
+                
+                <button>Salvar</button>
+            </form>
+        </div>
+        
+        <h2>Editar Estilos</h2>
+        
+        <div class="sla">
+            
+            <form id="form-update">
+                <label>
+                    ID
+                    <input type="text" name="id">
+                </label>
+                <label>
+                    Descrição
+                    <input type="text" name="novaDescricao">
+                </label>
+                
+                <button>Salvar</button>
+            </form>
+            
+        </div>
+        
+        <h2>Excluir Estilo (Por ID)</h2>
+        
+        <div class="sla">
+            
+            <form id="form-delete">
+                <label>
+                    ID
+                    <input type="text" name="id">
+                </label>
+                
+                <button>Excluir</button>
+            </form>
+            
+        </div>
+        
+    </main>
+
+    <a href="./index.html">Voltar</a>
+
+    <button id="listar" type="submit">Listar Estilos</button>
+
+    <div id="div-estilos"></div>
+
+    <script src="rendererEstilo.js"></script>
+</body>
+</html>

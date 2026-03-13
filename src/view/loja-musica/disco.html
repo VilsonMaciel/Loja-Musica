@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Discos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+
+        <h2>Cadastro de Discos</h2>
+        
+        <div class="sla">
+            
+            <form id="form-create">
+
+                <label>Nome<input type="text" name="nome"></label>
+                <label>Data de Lançamento<input type="date" name="dataLancamento"></label>
+                <label>Gravadora<input type="text" name="gravadora"></label>
+                
+                <button>Salvar</button>
+                
+            </form>
+            
+        </div>
+        
+        <h2>Modificar Disco</h2>
+        
+        <div class="sla">
+            
+            <form id="form-update">
+
+                <label>ID<input type="text" name="id"></label>
+                <label>Novo Nome<input type="text" name="novoNome"></label>
+                <label>Data de Lançamento<input type="date" name="novaDataLancamento"></label>
+                <label>Gravadora<input type="text" name="novaGravadora"></label>
+                
+                <button>Salvar</button>
+
+            </form>
+
+        </div>
+
+        <h2>Excluir Disco (Por ID)</h2>
+        
+        <div class="sla">
+            
+            <form id="form-delete">
+
+                <label>ID<input type="text" name="id"></label>
+                
+                <button>Excluir</button>
+
+            </form>
+            
+        </div>
+
+    </main>
+
+    <a href="./index.html">Voltar</a>
+
+    <button id="listar" type="submit">Listar Discos</button>
+    
+    <div id="div-discos"></div>
+
+    <script src="rendererDisco.js"></script>
+</body>
+</html>
